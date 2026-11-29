@@ -1,7 +1,4 @@
 # Main board (hopebloom-main)
-
-Copy the KiCad project here:
-
 - `hopebloom-main.kicad_pro`
 - `hopebloom-main.kicad_sch`
 - `hopebloom-main.kicad_pcb`
