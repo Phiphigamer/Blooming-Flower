@@ -1,31 +1,33 @@
-Item,Qty,Reference,Part,Value / spec,Package,Board / use,Source,Link
-1,1,U2,ESP32-C3-MINI-1-N4 module,Wi-Fi + BLE / 4 MB flash,Module,Main PCB,LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=ESP32-C3-MINI-1-N4
-2,1,U1,AMS1117-3.3 regulator,5 V -> 3.3 V,SOT-223,Main PCB,LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=AMS1117-3.3
-3,1,U3,TTP223-BA6 touch detector,1-key capacitive touch,SOT-23-6,Main PCB,LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=TTP223-BA6
-4,1,U4,74AHCT1G125 buffer,3.3 V -> 5 V data level shift,SOT-23-5,Main PCB,LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=74AHCT1G125
-5,1,J1,USB-C receptacle 16 pin,USB 2.0,SMD,Main PCB,LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=USB-C%2016P%20receptacle
-6,20,D2-D9 (main) + 12 (core),WS2812B RGB LED,addressable,5050,8 on main PCB + 12 on LED core PCB,LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=WS2812B
-7,1,D1,LED red,power indicator,0603,Main PCB,LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=LED%20red%200603
-8,2,R1 R2,Resistor,5.1k,0603,Main PCB (USB-C CC),LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=5.1k%200603%20resistor
-9,1,R3,Resistor,1k,0603,Main PCB,LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=1k%200603%20resistor
-10,3,R4 R5 R6,Resistor,10k,0603,Main PCB,LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=10k%200603%20resistor
-11,1,R7,Resistor,330,0603,Main PCB,LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=330%200603%20resistor
-12,2,C1 C3,Capacitor,10uF,0805,Main PCB,LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=10uF%200805
-13,1,C2,Capacitor,22uF,0805,Main PCB,LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=22uF%200805
-14,1,C5,Capacitor,1uF,0603,Main PCB,LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=1uF%200603
-15,23,C4 C6-C15 (main) + 12 (core),Capacitor,100nF,0603,Main PCB + LED core PCB,LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=100nF%200603
-16,1,C16,Electrolytic capacitor,470uF 10V,SMD,Main PCB (servo reserve),LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=470uF%2010V%20SMD
-17,2,SW1 SW2,Tactile switch,RESET / BOOT,SMD,Main PCB,LCSC (JLCPCB assembly),https://www.lcsc.com/search?q=tactile%20switch%20SMD
-18,2,J2 J3 + core J1,3-pin connector + cable,2.54 mm,THT,Servo and LED core cable,LCSC,https://www.lcsc.com/search?q=3P%202.54mm%20header
-19,1,,Main PCB fabrication + assembly,Round 108 mm / 2 layers,,Main PCB,JLCPCB,https://jlcpcb.com
-20,1,,LED core PCB fabrication + assembly,Round 37 mm / 2 layers,,Flower head,JLCPCB,https://jlcpcb.com
-21,1,13,Micro servo MG90S,metal gear,,Base,AliExpress,https://www.aliexpress.com/w/wholesale-MG90S-servo.html
-22,1,7,Aluminium tube,8 mm OD x 1 mm wall / 190 mm,,Stem,AliExpress,https://www.aliexpress.com/w/wholesale-aluminum-tube-8mm.html
-23,1,8,Steel rod,3 mm / ~212 mm,,Pushrod,AliExpress,https://www.aliexpress.com/w/wholesale-3mm-steel-rod.html
-24,1,3,Steel wire,1 mm (cut to 5 x 26.5 mm),,Petal links,AliExpress,https://www.aliexpress.com/w/wholesale-1mm-steel-wire.html
-25,5,2,Steel pin,1.5 mm x 9 mm,,Petal hinges,AliExpress,https://www.aliexpress.com/w/wholesale-1.5mm-dowel-pin.html
-26,1,15,Steel weight disc,96 mm x 4 mm,,Base weight,AliExpress,https://www.aliexpress.com/w/wholesale-steel-disc-96mm.html
-27,2,17,Screw M2 x 8,,,Servo frame,AliExpress,https://www.aliexpress.com/w/wholesale-M2x8-screw.html
-28,1,1 4 6 9 10 11 14 16,3D printed parts,PLA + translucent PETG (see cad/stl),,Petals cup base ring cap leaf frame head,JLC3DP,https://jlc3dp.com
-29,1,,USB-C cable + 5 V 2 A adapter,,,Power,AliExpress,https://www.aliexpress.com/w/wholesale-usb-c-5v-2a-charger.html
-30,1,,Pinecil soldering iron,tool,,Assembly (connectors and wires),PINE64,https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/
+Item,Qty,Reference,Part,Value / spec,Board / use,Source,Unit price,Total price,Currency,Link,Notes
+1,1,,Main PCB fabrication (5 boards minimum order),Round 108 mm / 2 layers / 1.6 mm / OSP,Main PCB,JLCPCB,10.20,10.20,USD,https://jlcpcb.com/quote,5 is the minimum quantity; 2 are used
+2,1,,Main PCB assembly (2 boards) incl. parts below + LED baking,Standard PCBA / top side,Main PCB,JLCPCB,79.77,79.77,USD,https://jlcpcb.com/quote,Price includes all JLCPCB parts listed in items 5-21
+3,1,,LED core PCB fabrication (5 boards minimum order),Round 37 mm / 2 layers / 1.6 mm / OSP,LED core PCB,JLCPCB,4.00,4.00,USD,https://jlcpcb.com/quote,5 is the minimum quantity; 2 are used
+4,1,,LED core PCB assembly (2 boards) incl. parts below + LED baking,Standard PCBA / top side,LED core PCB,JLCPCB,45.82,45.82,USD,https://jlcpcb.com/quote,Price includes all JLCPCB parts listed in items 5-21
+5,2,U2,ESP32-C3-MINI-1-N4 (C2838502),Wi-Fi + BLE module 4 MB,Main PCB,JLCPCB assembly,,0,USD,https://www.lcsc.com/product-detail/C2838502.html,Included in item 2
+6,2,U1,AMS1117-3.3 (C6186),5 V to 3.3 V LDO,Main PCB,JLCPCB assembly,,0,USD,https://www.lcsc.com/product-detail/C6186.html,Included in item 2
+7,2,U3,TTP223-BA6-TD (C42422127),1-key capacitive touch (TTP223-BA6 compatible),Main PCB,JLCPCB assembly,,0,USD,https://www.lcsc.com/product-detail/C42422127.html,Included in item 2; TTP223-BA6 was out of stock
+8,2,U4,74AHCT1G125GV (C52140417),3.3 V to 5 V level shifter,Main PCB,JLCPCB assembly,,0,USD,https://www.lcsc.com/product-detail/C52140417.html,Included in item 2
+9,2,J1,TYPE-C-31-M-12 (C165948),USB-C 16 pin receptacle,Main PCB,JLCPCB assembly,,0,USD,https://www.lcsc.com/product-detail/C165948.html,Included in item 2
+10,40,D2-D9 (main) + D1-D12 (core),XL-5050RGBC-2812B (C2843785),WS2812B 5050 addressable RGB LED,Main PCB + LED core PCB,JLCPCB assembly,,0,USD,https://www.lcsc.com/product-detail/C2843785.html,8 per main board + 12 per core board; included in items 2 and 4
+11,2,D1,XL-1608SURC-06 (C965799),Red LED 0603,Main PCB,JLCPCB assembly,,0,USD,https://www.lcsc.com/product-detail/C965799.html,Included in item 2
+12,4,R1 R2,0603WAF5101T5E (C23186),5.1k 0603,Main PCB (USB-C CC),JLCPCB assembly,,0,USD,https://www.lcsc.com/product-detail/C23186.html,Included in item 2
+13,2,R3,0603WAF1001T5E (C21190),1k 0603,Main PCB,JLCPCB assembly,,0,USD,https://www.lcsc.com/product-detail/C21190.html,Included in item 2
+14,6,R4 R5 R6,0603WAF1002T5E (C25804),10k 0603,Main PCB,JLCPCB assembly,,0,USD,https://www.lcsc.com/product-detail/C25804.html,Included in item 2
+15,2,R7,0603WAF3300T5E (C23138),330 0603,Main PCB,JLCPCB assembly,,0,USD,https://www.lcsc.com/product-detail/C23138.html,Included in item 2
+16,6,C1 C3 (main) + C14 (core),CL21A106KAYNNNE (C15850),10uF 25V 0805,Main PCB + LED core PCB,JLCPCB assembly,,0,USD,https://www.lcsc.com/product-detail/C15850.html,Included in items 2 and 4
+17,2,C2,CL21A226MAQNNNE (C45783),22uF 25V 0805,Main PCB,JLCPCB assembly,,0,USD,https://www.lcsc.com/product-detail/C45783.html,Included in item 2
+18,2,C5,CL10A105KB8NNNC (C15849),1uF 50V 0603,Main PCB,JLCPCB assembly,,0,USD,https://www.lcsc.com/product-detail/C15849.html,Included in item 2
+19,46,C4 C6-C15 (main) + C1-C12 (core),CC0603KRX7R9BB104 (C14663),100nF 50V 0603,Main PCB + LED core PCB,JLCPCB assembly,,0,USD,https://www.lcsc.com/product-detail/C14663.html,11 per main board + 12 per core board; included in items 2 and 4
+20,2,C16,MVK 16V220M 6.3x8 (C165593),220uF 16V SMD electrolytic,Main PCB (servo/LED reserve),JLCPCB assembly,,0,USD,https://www.lcsc.com/product-detail/C165593.html,Included in item 2; 470uF in this size was out of stock
+21,6,J2 J3 (main) + J1 (core),2.54-1*3P (C49257),1x3 pin header 2.54 mm,Servo + LED core connectors,JLCPCB assembly (hand-soldered),,0,USD,https://www.lcsc.com/product-detail/C49257.html,Included in items 2 and 4
+22,0,SW1 SW2 TP1,Not assembled,RESET / BOOT buttons and touch pad,Main PCB,,,0,,,Buttons not needed (programming over USB-C); TP1 is a copper pad
+23,1,,PCB shipping,DHL Express,All PCBs,JLCPCB,25.00,25.00,USD,https://jlcpcb.com,Estimate; exact cost shown at checkout
+24,1,,Micro servo 9 g metal gear (MG90S size) - 2 pieces,4.8-6 V / 2 kg.cm,Petal mechanism (1 per flower),Amazon.fr,9.99,9.99,EUR,https://www.amazon.fr/dp/B0C1NCVS6J,
+25,1,,Aluminium tube 8 mm OD x 6 mm ID x 300 mm - 2 pieces,6063 aluminium,Stems (cut to 190 mm),Amazon.fr,8.07,8.07,EUR,https://www.amazon.fr/dp/B0CXMMVBFL,
+26,1,,Stainless steel rod assortment 1 / 1.5 / 2 / 2.5 / 3 mm x 300 mm,304 stainless,3 mm pushrods (cut to 212 mm) + 1 mm petal links (cut to 26.5 mm),Amazon.fr,12.31,12.31,EUR,https://www.amazon.fr/dp/B0D6YWB7C2,Cheapest way to get both 3 mm and 1 mm rod
+27,1,,Dowel pins 1.5 x 10 mm - 100 pieces,304 stainless,Petal hinges (10 needed),Amazon.fr,11.69,11.69,EUR,https://www.amazon.fr/dp/B07NVD8V7D,Smallest pack available
+28,1,,M2 stainless screw kit,M2 x 8 mm used,Servo frame (4 needed),Amazon.fr,9.99,9.99,EUR,https://www.amazon.fr/dp/B0GYQ7RR4Y,
+29,1,,Jumper wires 20 cm (F-F / M-F / M-M) - 120 pieces,2.54 mm Dupont,Cable from main PCB to LED core PCB,Amazon.fr,8.54,8.54,EUR,https://www.amazon.fr/dp/B01JD5WCG2,
+30,2,,Base weight,~96 mm steel disc or stacked steel washers,Base,TBD,,0,EUR,,To be confirmed
+31,1,1 4 6 9 10 11 14 16,3D printed parts,PLA + translucent PETG (see cad/stl),Petals cup base ring cap leaf frame head,JLC3DP,,,USD,https://jlc3dp.com,Quote to add
+32,2,,USB-C cable + 5 V 2 A charger,,Power,Already owned,0,0,EUR,,Already owned
