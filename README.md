@@ -46,9 +46,6 @@ The idea is a pair of connected flowers, one by the patient's bed and one at hom
 | EN | RESET button |
 
 ## 3D assembly
-
-<!-- TODO: add a screenshot of the assembly (Onshape / Fusion) here -->
-
 - [`cad/HopeBloom_revD_assembly_open.step`](cad/HopeBloom_revD_assembly_open.step): full assembly, petals open
 - [`cad/HopeBloom_revD_assembly_closed.step`](cad/HopeBloom_revD_assembly_closed.step): full assembly, bud closed
 - [`cad/step/`](cad/step): one STEP file per part (17 parts)
@@ -57,8 +54,11 @@ The idea is a pair of connected flowers, one by the patient's bed and one at hom
 - [`docs/HopeBloom_HB-003_revD_drawing.pdf`](docs/HopeBloom_HB-003_revD_drawing.pdf): technical drawing with the mechanical BOM
 
 ## PCB
-
-<!-- TODO: add screenshots of the schematics and PCBs here -->
+<img width="1330" height="827" alt="image" src="https://github.com/user-attachments/assets/1fbd18b8-0cc1-403f-99b3-6774c1c04983" />
+<img width="1067" height="518" alt="image" src="https://github.com/user-attachments/assets/e40f419a-ca10-4e95-bf17-5e3ceace4cb4" />
+<img width="1137" height="817" alt="image" src="https://github.com/user-attachments/assets/51928111-69c7-400f-a7a9-a90b15db41a1" />
+<img width="1340" height="777" alt="image" src="https://github.com/user-attachments/assets/14f4bd52-a094-42fa-9a2b-d95addae8754" />
+<img width="1037" height="811" alt="image" src="https://github.com/user-attachments/assets/419c21c8-7f62-421f-bb3f-918c123306b0" />
 
 - [`pcb/main-board/`](pcb/main-board): KiCad project for the main board in the base
 - [`pcb/led-core/`](pcb/led-core): KiCad project for the 12-LED core board
