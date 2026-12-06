@@ -1,30 +1,14 @@
 Part,Qty,Unit price (USD),Total price (USD),Link,Used for,Notes
-Main PCB fabrication (min. order 5 boards),5,2.04,10.20,https://jlcpcb.com/quote,"Main PCB, round 108 mm, 2 layers, OSP",
-"Main PCB assembly service for 2 boards (setup, stencil, feeders, SMT, hand-solder, X-ray, LED baking)",1,67.68,67.68,https://jlcpcb.com/quote,Main PCB,Total PCBA quote 79.77 minus 12.09 of components listed below
-LED core PCB fabrication (min. order 5 boards),5,0.8,4.00,https://jlcpcb.com/quote,"LED core PCB, round 37 mm, 2 layers, OSP",
-"LED core PCB assembly service for 2 boards (setup, stencil, feeders, SMT, hand-solder, LED baking)",1,43.37,43.37,https://jlcpcb.com/quote,LED core PCB,Total PCBA quote 45.82 minus 2.45 of components listed below
-ESP32-C3-MINI-1-N4 (C2838502),2,3.1331,6.27,https://www.lcsc.com/product-detail/C2838502.html,"U2 Wi-Fi/BLE module, main PCB",
-AMS1117-3.3 (C6186),2,0.2018,0.40,https://www.lcsc.com/product-detail/C6186.html,"U1 3.3 V regulator, main PCB",
-TTP223-BA6-TD (C42422127),5,0.1643,0.82,https://www.lcsc.com/product-detail/C42422127.html,"U3 touch sensor, main PCB (JLCPCB min. qty 5)",
-74AHCT1G125GV (C52140417),6,0.0758,0.45,https://www.lcsc.com/product-detail/C52140417.html,"U4 level shifter, main PCB (JLCPCB min. qty 6)",
-TYPE-C-31-M-12 (C165948),2,0.1874,0.37,https://www.lcsc.com/product-detail/C165948.html,"J1 USB-C, main PCB",
-XL-5050RGBC-2812B WS2812B (C2843785),48,0.0547,2.63,https://www.lcsc.com/product-detail/C2843785.html,"D2-D9 main (x8) + D1-D12 core (x12), incl. JLCPCB attrition",
-XL-1608SURC-06 red LED 0603 (C965799),20,0.0037,0.07,https://www.lcsc.com/product-detail/C965799.html,"D1 power LED, main PCB (min. qty 20)",
-5.1k 0603 (C23186),20,0.0015,0.03,https://www.lcsc.com/product-detail/C23186.html,"R1 R2 USB-C CC, main PCB (min. qty 20)",
-1k 0603 (C21190),20,0.0015,0.03,https://www.lcsc.com/product-detail/C21190.html,"R3, main PCB (min. qty 20)",
-10k 0603 (C25804),20,0.0017,0.03,https://www.lcsc.com/product-detail/C25804.html,"R4-R6, main PCB (min. qty 20)",
-330 0603 (C23138),20,0.0018,0.04,https://www.lcsc.com/product-detail/C23138.html,"R7 LED data, main PCB (min. qty 20)",
-10uF 0805 (C15850),40,0.0306,1.22,https://www.lcsc.com/product-detail/C15850.html,C1 C3 main + C14 core (min. qty 20 per board),
-22uF 0805 (C45783),6,0.089,0.53,https://www.lcsc.com/product-detail/C45783.html,"C2, main PCB",
-1uF 0603 (C15849),20,0.0136,0.27,https://www.lcsc.com/product-detail/C15849.html,"C5, main PCB (min. qty 20)",
-100nF 0603 (C14663),76,0.0048,0.36,https://www.lcsc.com/product-detail/C14663.html,C4 C6-C15 main + C1-C12 core,
-220uF 16V SMD electrolytic MVK 6.3x8 (C165593),5,0.1414,0.71,https://www.lcsc.com/product-detail/C165593.html,"C16 power reserve, main PCB",
-1x3 pin header 2.54 mm (C49257),10,0.0289,0.29,https://www.lcsc.com/product-detail/C49257.html,J2 J3 main + J1 core connectors,
-PCB shipping DHL Express (estimate),1,25,25.00,https://jlcpcb.com,All PCBs,Exact cost shown at checkout
-"Micro servo 9 g metal gear MG90S size, 2 pieces",1,11.17,11.17,https://www.amazon.fr/dp/B0C1NCVS6J,"Petal mechanism, 1 per flower",Amazon.fr price 9.99 EUR converted at 1 EUR = 1.118 USD
-"Aluminium tube 8 mm OD x 6 mm ID x 300 mm, 2 pieces",1,9.02,9.02,https://www.amazon.fr/dp/B0CXMMVBFL,"Stems, cut to 190 mm",Amazon.fr price 8.07 EUR converted at 1 EUR = 1.118 USD
-Stainless rod assortment 1-3 mm x 300 mm,1,13.76,13.76,https://www.amazon.fr/dp/B0D6YWB7C2,3 mm pushrods + 1 mm petal links,Amazon.fr price 12.31 EUR converted at 1 EUR = 1.118 USD
-"Dowel pins 1.5 x 10 mm, 100 pieces (smallest pack)",1,13.07,13.07,https://www.amazon.fr/dp/B07NVD8V7D,"Petal hinges, 10 needed",Amazon.fr price 11.69 EUR converted at 1 EUR = 1.118 USD
-M2 stainless screw kit,1,11.17,11.17,https://www.amazon.fr/dp/B0GYQ7RR4Y,"Servo frame, 4 x M2x8 needed",Amazon.fr price 9.99 EUR converted at 1 EUR = 1.118 USD
-Jumper wires 20 cm F-F/M-F/M-M,1,9.55,9.55,https://www.amazon.fr/dp/B01JD5WCG2,Cable main PCB to LED core PCB,Amazon.fr price 8.54 EUR converted at 1 EUR = 1.118 USD
-USB-C cable + 5 V 2 A charger,2,0,0.00,,Power,Already owned
+"Main PCB fabrication (5 boards, JLCPCB minimum order)",1,10.20,10.20,https://jlcpcb.com/quote,"Main PCB, round 108 mm, 2 layers, OSP",5 is the minimum order; 2 are assembled
+Main PCB assembly for 2 boards (all components included),1,79.77,79.77,https://jlcpcb.com/quote,"Main PCB: ESP32-C3-MINI-1, USB-C, AMS1117, TTP223, 74AHCT1G125, 8x WS2812B, passives, headers",Price is the full JLCPCB PCBA quote; components are in pcb/main-board/production/hopebloom-main_bom.csv
+"LED core PCB fabrication (5 boards, JLCPCB minimum order)",1,4.00,4.00,https://jlcpcb.com/quote,"LED core PCB, round 37 mm, 2 layers, OSP",5 is the minimum order; 2 are assembled
+LED core PCB assembly for 2 boards (all components included),1,45.82,45.82,https://jlcpcb.com/quote,"LED core PCB: 12x WS2812B, capacitors, header",Price is the full JLCPCB PCBA quote; components are in pcb/led-core/production/hopebloom-led-core_bom.csv
+PCB shipping (estimate),1,25.00,25.00,https://jlcpcb.com,Both PCB orders,Cheapest option shown at checkout
+"MG90S metal gear micro servo, 2 pieces (choose 2pcs 180 degree)",1,5.47,5.47,https://fr.aliexpress.com/item/1005008626768357.html,"Petal mechanism, 1 per flower","AliExpress 4.89 EUR each, converted at 1 EUR = 1.118 USD"
+Aluminium tube 8 mm OD x 1 mm wall x 300 mm,2,1.65,3.30,https://fr.aliexpress.com/item/1005009995950310.html,"Stems, cut to 190 mm, 1 per flower","AliExpress 1.48 EUR each, converted at 1 EUR = 1.118 USD"
+Stainless steel rod 3 mm x 250 mm,2,1.29,2.58,https://fr.aliexpress.com/item/1005006293171727.html,"Pushrods, cut to 212 mm, 1 per flower","AliExpress 1.15 EUR each, converted at 1 EUR = 1.118 USD"
+"Stainless steel rod 1 mm x 100 mm, 10 pieces",1,3.01,3.01,https://fr.aliexpress.com/item/1005005184745746.html,"Petal links, cut to 26.5 mm (10 needed)","AliExpress 2.69 EUR each, converted at 1 EUR = 1.118 USD"
+"Stainless steel rod 1.5 mm x 100 mm, 10 pieces",1,4.24,4.24,https://fr.aliexpress.com/item/1005005184745746.html,"Petal hinge pins, cut to 9 mm (10 needed)","AliExpress 3.79 EUR each, converted at 1 EUR = 1.118 USD"
+"M2 x 8 mm button head screws, 50 pieces",1,2.27,2.27,https://fr.aliexpress.com/item/32810852732.html,Servo frame (4 needed),"AliExpress 2.03 EUR each, converted at 1 EUR = 1.118 USD"
+"Dupont jumper wires 20 cm, F-F / M-F / M-M, 120 pieces",1,4.13,4.13,https://fr.aliexpress.com/item/1005007791660521.html,Cable from main PCB to LED core PCB,"AliExpress 3.69 EUR each, converted at 1 EUR = 1.118 USD"
+USB-C cable + 5 V 2 A charger,2,0.00,0.00,,Power,Already owned
