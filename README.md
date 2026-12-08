@@ -90,7 +90,7 @@ See [`bom.csv`](bom.csv). The PCBs are made and assembled by JLCPCB, and the pri
 - [x] Concept and mechanism (rev C)
 - [x] 3D model, STEP files, technical drawing
 - [x] LED core PCB: schematic, layout, DRC
-- [ ] Main PCB: schematic (in progress), layout, DRC
-- [ ] Gerbers for both boards
+- [x] Main PCB: schematic, layout, DRC
+- [x] Gerbers for both boards
 - [x] Firmware (first version, not yet tested on hardware)
 - [ ] Build and test
