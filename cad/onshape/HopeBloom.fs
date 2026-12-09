@@ -1,21 +1,6 @@
 FeatureScript 3132;
 import(path : "onshape/std/common.fs", version : "3132.0");
 
-/*
- * HopeBloom - connected blooming flower lamp
- * -------------------------------------------
- * One custom feature that builds every part of the flower as native Onshape
- * solids: base, base lid, stem, leaf, hub, petals, slider and core diffuser.
- *
- * How to use:
- *   1. In an Onshape document, click "+" > "Create Feature Studio".
- *   2. Replace its whole content with this file and click Commit.
- *   3. Open a Part Studio: the "HopeBloom flower" feature is now in the
- *      toolbar (custom features menu). Insert it and adjust the inputs.
- *
- * Internal units are millimetres. Hinge pins are 1.75 mm filament, the push
- * rod is 2 mm steel, the servo is an SG90.
- */
 
 const BASE_D_BOUNDS = { (millimeter) : [90, 110, 200] } as LengthBoundSpec;
 const BASE_H_BOUNDS = { (millimeter) : [30, 38, 80] } as LengthBoundSpec;
