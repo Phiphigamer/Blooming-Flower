@@ -53,12 +53,6 @@ The idea is a pair of connected flowers, one by the patient's bed and one at hom
 - [`cad/hopebloom_model.py`](cad/hopebloom_model.py): parametric CadQuery source of the model
 - [`docs/HopeBloom_HB-003_revD_drawing.pdf`](docs/HopeBloom_HB-003_revD_drawing.pdf): technical drawing with the mechanical BOM
 
-### Onshape
-- **[Open the HopeBloom model in Onshape](https://cad.onshape.com/documents/9cd70282fa1571bc33165281)** (public, view and copy)
-- [`cad/onshape/HopeBloom.fs`](cad/onshape/HopeBloom.fs): the FeatureScript behind it. One custom feature, *HopeBloom flower*, builds all 12 parts natively (base, lid, stem, leaf, hub, 5 petals, slider, core diffuser), with inputs for base size, stem length, petal count, bloom angle and print clearance.
-
-This Onshape version is a simplified parametric take on the flower (Ø110 base, SG90 servo, slider-driven petals). The rev D files above remain the reference design.
-
 ## PCB
 <img width="1330" height="827" alt="image" src="https://github.com/user-attachments/assets/1fbd18b8-0cc1-403f-99b3-6774c1c04983" />
 <img width="1067" height="518" alt="image" src="https://github.com/user-attachments/assets/e40f419a-ca10-4e95-bf17-5e3ceace4cb4" />
